@@ -26,6 +26,13 @@
     "mongodb": "^6.19.0",
     "mongoose": "^8.18.1",
     "morgan": "^1.10.1",
-    "openai": "^5.20.2"
+    "openai": "^6.49.0",
+    "zod": "^4.6.7"
+  },
+  "overrides": {},
+  "allowScripts": {
+    "@google/genai@1.52.0": true,
+    "bcrypt@6.0.0": true,
+    "protobufjs@7.6.6": true
   }
 }

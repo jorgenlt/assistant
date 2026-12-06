@@ -11,7 +11,6 @@
   },
   "dependencies": {
     "@reduxjs/toolkit": "^2.8.2",
-    "@tailwindcss/vite": "^4.1.12",
     "axios": "^1.11.0",
     "date-fns": "^4.1.0",
     "fuse.js": "^7.1.0",
@@ -27,12 +26,12 @@
     "redux": "^5.0.1",
     "redux-persist": "^6.0.0",
     "remark-gfm": "^4.0.1",
-    "spinners-react": "^1.0.11",
-    "tailwindcss": "^4.1.12"
+    "spinners-react": "^1.0.11"
   },
   "devDependencies": {
     "@eslint/js": "^9.33.0",
     "@tailwindcss/typography": "^0.5.16",
+    "@tailwindcss/vite": "^4.3.5",
     "@types/react": "^19.1.10",
     "@types/react-dom": "^19.1.7",
     "@vitejs/plugin-react": "^5.0.0",
@@ -40,6 +39,15 @@
     "eslint-plugin-react-hooks": "^5.2.0",
     "eslint-plugin-react-refresh": "^0.4.20",
     "globals": "^16.3.0",
+    "tailwindcss": "^4.3.5",
     "vite": "^7.1.2"
+  },
+  "overrides": {
+    "@tailwindcss/typography": {
+      "postcss-selector-parser": "^6.1.5"
+    },
+    "refractor": {
+      "prismjs": "^1.30.0"
+    }
   }
 }
